@@ -283,10 +283,7 @@ export function Navbar({data, variant = 'light'}: NavbarProps) {
             aria-label="Commit home"
           >
             <CommitWordmark
-              className={cn(
-                'h-7 w-auto',
-                variant === 'dark' ? 'text-white' : 'text-brand-charcoal',
-              )}
+              className="h-7 w-auto text-brand-pink"
               periodClassName="fill-brand-yellow"
             />
           </Link>
