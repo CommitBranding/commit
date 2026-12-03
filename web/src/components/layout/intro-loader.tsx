@@ -166,6 +166,10 @@ export function IntroLoader({config}: {config: IntroConfig}) {
       >
         <CommitWordmark
           className="h-auto w-[calc(100vw-3rem)] max-w-[80rem] md:w-[calc(100vw-5rem)]"
+          style={{
+            color: traveling ? 'var(--brand-pink)' : 'var(--brand-charcoal)',
+            transition: `color ${periodMs}ms ${PERIOD_EASE}`,
+          }}
           periodStyle={{
             fill: traveling ? 'var(--brand-yellow)' : 'var(--brand-charcoal)',
             transition: `fill ${periodMs}ms ${PERIOD_EASE}`,

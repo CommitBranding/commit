@@ -2,6 +2,7 @@ import {cn} from '@/lib/cn'
 
 type CommitWordmarkProps = {
   className?: string
+  style?: React.CSSProperties
   /** Accessible title when used as a standalone logo */
   title?: string
   /** Period fill — defaults to charcoal; use brand yellow after intro / in nav */
@@ -15,6 +16,7 @@ type CommitWordmarkProps = {
  */
 export function CommitWordmark({
   className,
+  style,
   title = 'Commit',
   periodClassName,
   periodStyle,
@@ -26,6 +28,7 @@ export function CommitWordmark({
       fill="none"
       overflow="visible"
       className={cn('overflow-visible text-brand-charcoal', className)}
+      style={style}
       role="img"
       aria-label={title}
     >
